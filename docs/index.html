@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <meta name="referrer" content="strict-origin" />
+    <meta
+      http-equiv="Content-Security-Policy"
+      content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://tile.openstreetmap.org; base-uri 'none'; form-action 'none'; object-src 'none'"
+    />
+    <title>Farsquare · Astana</title>
+    <meta
+      name="description"
+      content="Explore public places around Astana, try a meetup and leave a local tip. Independent community demo by Vireo."
+    />
+    <link rel="stylesheet" href="./leaflet.css" />
+    <link rel="stylesheet" href="./style.css" />
+    <script defer src="./app.js"></script>
+  </head>
+  <body>
+    <header>
+      <div class="brand"><b>✳</b> Farsquare</div>
+      <button id="info"><i data-lucide="info"></i> Demo</button>
+    </header>
+    <main>
+      <div class="intro">
+        <div>
+          <small>ASTANA · KAZAKHSTAN</small>
+          <h1 id="heading">Explore</h1>
+        </div>
+        <div id="clock"></div>
+      </div>
+      <section id="explore">
+        <label class="search"
+          ><i data-lucide="search"></i
+          ><input
+            id="query"
+            type="search"
+            placeholder="Find a place or activity"
+            aria-label="Find a place or activity"
+        /></label>
+        <div class="filters" id="filters"></div>
+        <div class="layout">
+          <div id="mapbox">
+            <div id="map"></div>
+            <button id="loadmap">
+              <i data-lucide="map"></i> Load street map</button
+            ><span id="notice">Map tiles from OpenStreetMap · No GPS</span>
+          </div>
+          <div>
+            <div class="row">
+              <h2 id="count"></h2>
+              <button id="favorites">
+                <i data-lucide="bookmark"></i> Saved
+              </button>
+            </div>
+            <div id="places"></div>
+          </div>
+        </div>
+      </section>
+      <section id="today" hidden>
+        <p>
+          Sample meetups and your own plans for today. Changes stay in this tab.
+        </p>
+        <div id="events"></div>
+      </section>
+      <section id="contribute" hidden>
+        <p>
+          Try a tip or plan a meetup. Only you can see your edits. Refresh to
+          clear them.
+        </p>
+        <form id="editor">
+          <label>Place<select id="venue" required></select></label>
+          <label
+            >Contribution<select id="kind">
+              <option>Meetup</option>
+              <option>Tip</option>
+            </select></label
+          >
+          <label id="when"
+            >Today in Astana<input id="time" type="time" required
+          /></label>
+          <label
+            >Details<textarea
+              id="details"
+              maxlength="180"
+              rows="3"
+              placeholder="What should people know?"
+              required
+            ></textarea>
+          </label>
+          <button class="primary">Add to my demo</button>
+        </form>
+      </section>
+      <footer>
+        Independent demo by Vireo ·
+        <a href="https://www.openstreetmap.org/copyright"
+          >© OpenStreetMap contributors</a
+        >
+        ·
+        <a href="https://github.com/vireo2/farsquare/blob/main/CONTRIBUTING.md"
+          >Build with us</a
+        >
+        · <button id="privacy">Privacy</button>
+      </footer>
+    </main>
+    <nav>
+      <button data-tab="explore" aria-current="page">
+        <i data-lucide="compass"></i>Explore</button
+      ><button data-tab="today"><i data-lucide="calendar-days"></i>Today</button
+      ><button data-tab="contribute">
+        <i data-lucide="circle-plus"></i>Contribute
+      </button>
+    </nav>
+    <dialog>
+      <div class="row">
+        <small id="label"></small
+        ><button aria-label="Close" id="close"><i data-lucide="x"></i></button>
+      </div>
+      <div id="content"></div>
+    </dialog>
+  </body>
+</html>

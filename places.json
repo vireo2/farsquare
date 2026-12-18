@@ -1,0 +1,110 @@
+[
+  {
+    "id": "astana-hub",
+    "name": "Astana Hub C3.5",
+    "category": "Work",
+    "lat": 51.087948,
+    "lng": 71.416523,
+    "description": "Technology park in the EXPO district. Check event and visitor access with the venue.",
+    "source": "https://yandex.kz/maps/163/astana/house/manggilik_el_dangghyly_s3_5/Y0gYcgZmTEcEQFtrfXx5dnVnbA%3D%3D/inside/"
+  },
+  {
+    "id": "nur-alem",
+    "name": "Nur Alem · alem.ai",
+    "category": "Culture",
+    "lat": 51.0892,
+    "lng": 71.4162,
+    "description": "The landmark EXPO 2017 glass sphere, now home to an AI center and the Singularity Museum.",
+    "source": "https://trycentralasia.com/kazakhstan/nur-alem/"
+  },
+  {
+    "id": "astana-it-university",
+    "name": "Astana IT University",
+    "category": "Work",
+    "lat": 51.0906792,
+    "lng": 71.4181709,
+    "description": "Technology-focused university near the EXPO grounds. Check access and event arrangements before visiting.",
+    "source": "https://iaar.agency/storage/photos/shares/forum/eng.pdf#page=1"
+  },
+  {
+    "id": "expo-congress-center",
+    "name": "EXPO Congress Center",
+    "category": "Work",
+    "lat": 51.092537,
+    "lng": 71.411376,
+    "description": "Conference and exhibition venue at 12 Heydar Aliyev Street.",
+    "source": "https://yandex.kz/maps/ru/163/astana/house/geydar_aliev_koshesi_12/Y0gYcgZhSkIBQFtrfXx4c3lgYg%3D%3D/inside/"
+  },
+  {
+    "id": "mega-silk-way",
+    "name": "MEGA Silk Way",
+    "category": "Food",
+    "lat": 51.08909,
+    "lng": 71.40733,
+    "description": "Shopping complex near EXPO with restaurants and cafés.",
+    "source": "https://mapcarta.com/W499328514"
+  },
+  {
+    "id": "nazarbayev-university",
+    "name": "Nazarbayev University",
+    "category": "Work",
+    "lat": 51.09251,
+    "lng": 71.3978,
+    "description": "English-medium research university on Qabanbay Batyr Avenue. Campus visitor access may be restricted.",
+    "source": "https://mapcarta.com/W424894683"
+  },
+  {
+    "id": "expo-park",
+    "name": "EXPO Park",
+    "category": "Outdoors",
+    "lat": 51.093914,
+    "lng": 71.417297,
+    "description": "Outdoor park north of the EXPO grounds, with mapped walking and sports activity.",
+    "source": "https://orgeo.ru/place/14886?lang=en"
+  },
+  {
+    "id": "astana-ballet",
+    "name": "Astana Ballet Theatre",
+    "category": "Culture",
+    "lat": 51.09924,
+    "lng": 71.41965,
+    "description": "Theatre on Uly Dala Avenue. Check its official event programme for performances.",
+    "source": "https://mapcarta.com/W499328449"
+  },
+  {
+    "id": "hani-brunch",
+    "name": "Hani Brunch",
+    "category": "Food",
+    "lat": 51.101993,
+    "lng": 71.423238,
+    "description": "Brunch café and coffee spot on Turkestan Street, 28.",
+    "source": "https://urbanplaces.su/kz_astana/astana/card-70000001061553723-hani-brunch"
+  },
+  {
+    "id": "hani-cakes-coffee",
+    "name": "Hani Cakes & Coffee",
+    "category": "Food",
+    "lat": 51.1035,
+    "lng": 71.4241,
+    "description": "Coffee and pastry shop on Turkestan Street, 20.",
+    "source": "https://as.bebeshka.info/astana/hani-cakes-coffee-805525/"
+  },
+  {
+    "id": "botanical-garden",
+    "name": "Astana Botanical Garden",
+    "category": "Outdoors",
+    "lat": 51.10617,
+    "lng": 71.41657,
+    "description": "Large public garden with paths and green spaces opposite Astana Arena.",
+    "source": "https://mapcarta.com/W1196402246"
+  },
+  {
+    "id": "ulytau-alley",
+    "name": "Ulytau Alley",
+    "category": "Outdoors",
+    "lat": 51.10478,
+    "lng": 71.42674,
+    "description": "Pedestrian promenade east of the Botanical Garden and near the triumphal arch.",
+    "source": "https://mapcarta.com/W1268733732"
+  }
+]
