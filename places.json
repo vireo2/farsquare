@@ -6,7 +6,7 @@
     "lat": 51.087948,
     "lng": 71.416523,
     "description": "Technology park in the EXPO district. Check event and visitor access with the venue.",
-    "source": "https://yandex.kz/maps/163/astana/house/manggilik_el_dangghyly_s3_5/Y0gYcgZmTEcEQFtrfXx5dnVnbA%3D%3D/inside/"
+    "source": "https://astanahub.com/en/infrastructure/"
   },
   {
     "id": "nur-alem",
@@ -15,7 +15,7 @@
     "lat": 51.0892,
     "lng": 71.4162,
     "description": "The landmark EXPO 2017 glass sphere, now home to an AI center and the Singularity Museum.",
-    "source": "https://trycentralasia.com/kazakhstan/nur-alem/"
+    "source": "https://alem.ai/en/"
   },
   {
     "id": "astana-it-university",
@@ -24,7 +24,7 @@
     "lat": 51.0906792,
     "lng": 71.4181709,
     "description": "Technology-focused university near the EXPO grounds. Check access and event arrangements before visiting.",
-    "source": "https://iaar.agency/storage/photos/shares/forum/eng.pdf#page=1"
+    "source": "https://link.astanait.edu.kz/"
   },
   {
     "id": "expo-congress-center",
@@ -42,7 +42,7 @@
     "lat": 51.08909,
     "lng": 71.40733,
     "description": "Shopping complex near EXPO with restaurants and cafés.",
-    "source": "https://mapcarta.com/W499328514"
+    "source": "https://restaurants.mega.kz/ru/?sm=2"
   },
   {
     "id": "nazarbayev-university",
@@ -59,7 +59,7 @@
     "category": "Outdoors",
     "lat": 51.093914,
     "lng": 71.417297,
-    "description": "Outdoor park north of the EXPO grounds, with mapped walking and sports activity.",
+    "description": "Park location listed by a sports-event organizer for an April 2024 event. Current activities and access are unconfirmed.",
     "source": "https://orgeo.ru/place/14886?lang=en"
   },
   {
@@ -69,7 +69,7 @@
     "lat": 51.09924,
     "lng": 71.41965,
     "description": "Theatre on Uly Dala Avenue. Check its official event programme for performances.",
-    "source": "https://mapcarta.com/W499328449"
+    "source": "https://astanaballet.com/en/posters"
   },
   {
     "id": "hani-brunch",
@@ -77,7 +77,7 @@
     "category": "Food",
     "lat": 51.101993,
     "lng": 71.423238,
-    "description": "Brunch café and coffee spot on Turkestan Street, 28.",
+    "description": "Listed as a café and pastry shop at Turkestan Street, 28. Confirm current operation with the venue before visiting.",
     "source": "https://urbanplaces.su/kz_astana/astana/card-70000001061553723-hani-brunch"
   },
   {
@@ -86,7 +86,7 @@
     "category": "Food",
     "lat": 51.1035,
     "lng": 71.4241,
-    "description": "Coffee and pastry shop on Turkestan Street, 20.",
+    "description": "Previously listed at Turkestan Street, 20. This listing and its current operation could not be reconfirmed; check before visiting.",
     "source": "https://as.bebeshka.info/astana/hani-cakes-coffee-805525/"
   },
   {
@@ -95,7 +95,7 @@
     "category": "Outdoors",
     "lat": 51.10617,
     "lng": 71.41657,
-    "description": "Large public garden with paths and green spaces opposite Astana Arena.",
+    "description": "Botanical garden with paths and green spaces east of Astana Arena. Check current visitor access before visiting.",
     "source": "https://mapcarta.com/W1196402246"
   },
   {
@@ -104,7 +104,7 @@
     "category": "Outdoors",
     "lat": 51.10478,
     "lng": 71.42674,
-    "description": "Pedestrian promenade east of the Botanical Garden and near the triumphal arch.",
+    "description": "Previously mapped as a pedestrian promenade near the Botanical Garden. Location details and current access could not be reconfirmed.",
     "source": "https://mapcarta.com/W1268733732"
   }
 ]

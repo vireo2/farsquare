@@ -13,3 +13,7 @@ An organizer and ten volunteers, seven days, at least four returning users and t
 ## Attribution
 
 Map and selected place data © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), ODbL. Place links identify the references used. Check access with venues. Leaflet and Lucide licenses are in docs/NOTICE.txt.
+
+## Source review
+
+See the [18 December 2026 place-source audit](SOURCE_AUDIT.md) for field support, uncertain listings and map-pin limitations. A checked link is not a guarantee of current access.
